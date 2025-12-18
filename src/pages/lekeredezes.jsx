@@ -20,14 +20,14 @@ function Lekerdezes()
       const [inputId, setInputId] = useState("");
   
       const fetchOsszes = () => {
-          fetch("https://localhost:7242/api/Customers").then((res) => res.json()).then((tomb) => setAdat(tomb.map(({id,name}) =>({id,name}))))
+          fetch("https://localhost:7242/api/Products/").then((res) => res.json()).then((tomb) => setAdat(tomb.map(({id,name}) =>({id,name}))))
       };
   
           const fetchIdAlapjan = () => {
-          fetch(`https://localhost:7242/api/Customers/${inputId}`).then((res) => res.json()).then((obj) => setAdat(obj? [{id: obj.id, name : obj.name}] : []))
+          fetch(`https://localhost:7242/api/Products/${inputId}`).then((res) => res.json()).then((obj) => setAdat(obj? [{id: obj.id, name : obj.name}] : []))
       };
-  
-  
+
+
       return (
           <>
               <div className="container">

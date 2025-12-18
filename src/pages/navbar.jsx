@@ -15,6 +15,10 @@ function Navbar()
                 <NavLink to={"Post"}>
                     <li>Post</li>
                 </NavLink>
+                <NavLink to={"Modositas"}>
+                    <li>Modositas</li>
+                </NavLink>
+
             </ul>
         </div>
     )

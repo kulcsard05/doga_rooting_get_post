@@ -1,12 +1,12 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 import{Routes,Route} from "react-router-dom"
 import Navbar from './pages/navbar'
 import Home from './pages/Home'
 import Lekerdezes from './pages/lekeredezes'
 import Post from './pages/Post'
+import { Modositas } from './pages/modositas'
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -19,6 +19,8 @@ function App() {
       <Route path='/' element={<Home/>}/>
       <Route path='/lekerdezes' element={<Lekerdezes />}/>
       <Route path='/Post' element={<Post />}/>
+      <Route path='/Modositas' element={<Modositas />}/>
+
 
     </Routes>
 </>
